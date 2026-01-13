@@ -1,0 +1,25 @@
+    coditional statement
+1. if-esle (no limitaiton, can work with every condition)
+2. switch-case (has some limitation, cant work with every condition)
+
+I have 3 friends. 
+1. if rahim come with cycle then we will go for a ride.
+2. if karim come with car,then we will go for shopping
+3. if rafiq come by walking. then we will watch tv at home.
+4. if nobody come, then I will study by myself.
+
+if(condition1){
+    //statement...
+}
+    
+elsif(codition2){
+    //statement..
+}
+
+elsif(condition3){
+    //statement..
+}
+
+else(        ){
+    //statement...
+}
